@@ -58,3 +58,8 @@ npm run voice:video -- simple-present-vs-present-continuous
 - Video compositions are registered automatically from `src/video/data/projects.ts`.
 - The final render length is driven by scene durations and generated audio timings.
 - For grammar lessons, keep the text large and the scene layout simple.
+
+
+# sample Vedio 
+
+[LangAgent.ir Grammar](https://youtu.be/nBGw3-e8Gs8?si=bPYUxMsLNIzTuyuG)
