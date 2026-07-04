@@ -25,7 +25,11 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "voice:simple-present": "node scripts/generate-simple-present-elevenlabs.mjs",
+    "voice:present-continuous": "node scripts/generate-simple-present-elevenlabs.mjs present-continuous-tense",
+    "voice:video": "node scripts/generate-simple-present-elevenlabs.mjs",
+    "voiceover": "npm run voice:simple-present"
   },
   "sideEffects": [
     "*.css"

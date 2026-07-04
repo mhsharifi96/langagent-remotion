@@ -1,54 +1,60 @@
-# Remotion video
+# LangAgent video renderer
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+This is a data-driven Remotion project for generating educational videos.
+Each video is defined as data in `src/video/data/projects.ts`, then rendered
+through the shared scene system.
 
-Welcome to your Remotion project!
+## Structure
 
-## Commands
+- `src/video/data/projects.ts` defines projects, videos, scenes, themes, and formats.
+- `src/video/types.ts` defines the shared video schema.
+- `src/video/lib/timeline.ts` calculates scene timing and total duration.
+- `src/video/scenes/` contains reusable scene templates.
+- `src/Root.tsx` registers every video as a Remotion composition.
+- `src/Composition.tsx` renders a selected video from its data.
 
-**Install Dependencies**
+## Workflow
 
-```console
+1. Add or update a `ProjectVideo` in `src/video/data/projects.ts`.
+2. Place any required assets in `public/`.
+3. Generate voiceover audio with the ElevenLabs script if the video uses narration.
+4. Preview the composition in Remotion Studio.
+5. Render the final video with the Remotion CLI.
+
+## Common Commands
+
+Install dependencies:
+
+```bash
 npm i
 ```
 
-**Start Preview**
+Start the local preview:
 
-```console
+```bash
 npm run dev
 ```
 
-**Render video**
+Check code:
 
-```console
-npx remotion render
+```bash
+npm run lint
 ```
 
-**Upgrade Remotion**
+Render a video:
 
-```console
-npx remotion upgrade
+```bash
+npx remotion render simple-present-vs-present-continuous
 ```
 
-## Docs
+Generate voiceover audio:
 
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+```bash
+npm run voice:video -- simple-present-vs-present-continuous
+```
 
-## Help
+## Notes
 
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+- Video compositions are registered automatically from `src/video/data/projects.ts`.
+- The final render length is driven by scene durations and generated audio timings.
+- For grammar lessons, keep the text large and the scene layout simple.
