@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import { execFile } from "node:child_process";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -41,25 +42,55 @@ const loadDotEnv = async () => {
   }
 };
 
-const loadProjects = async () => {
-  const projectsPath = path.join(process.cwd(), "src", "video", "data", "projects.ts");
-  const source = await readFile(projectsPath, "utf8");
+const loadTsModule = (entryPath, cache = new Map()) => {
+  const modulePath = entryPath.endsWith(".ts") ? entryPath : `${entryPath}.ts`;
+  const filename = path.resolve(modulePath);
+
+  if (cache.has(filename)) {
+    return cache.get(filename).exports;
+  }
+
+  const source = readFileSync(filename, "utf8");
   const output = ts.transpileModule(source, {
     compilerOptions: {
       module: ts.ModuleKind.CommonJS,
       target: ts.ScriptTarget.ES2020,
     },
   }).outputText;
+  const module = { exports: {} };
+  cache.set(filename, module);
+
+  const localRequire = (request) => {
+    if (!request.startsWith(".")) {
+      return {};
+    }
+
+    return loadTsModule(path.resolve(path.dirname(filename), request), cache);
+  };
+
   const context = {
-    exports: {},
-    require: () => ({}),
+    exports: module.exports,
+    module,
+    require: localRequire,
   };
 
   vm.runInNewContext(output, context, {
-    filename: projectsPath,
+    filename,
   });
 
-  return context.exports.projects;
+  return module.exports;
+};
+
+const loadProjects = async () => {
+  const projectsPath = path.join(
+    process.cwd(),
+    "src",
+    "video",
+    "data",
+    "projects.ts",
+  );
+
+  return loadTsModule(projectsPath).projects;
 };
 
 const loadGeneratedAudioDurations = async () => {
@@ -72,23 +103,7 @@ const loadGeneratedAudioDurations = async () => {
   );
 
   try {
-    const source = await readFile(durationsPath, "utf8");
-    const output = ts.transpileModule(source, {
-      compilerOptions: {
-        module: ts.ModuleKind.CommonJS,
-        target: ts.ScriptTarget.ES2020,
-      },
-    }).outputText;
-    const context = {
-      exports: {},
-      require: () => ({}),
-    };
-
-    vm.runInNewContext(output, context, {
-      filename: durationsPath,
-    });
-
-    return context.exports.generatedAudioDurations ?? {};
+    return loadTsModule(durationsPath).generatedAudioDurations ?? {};
   } catch (error) {
     if (error.code === "ENOENT") {
       return {};
@@ -103,7 +118,8 @@ await loadDotEnv();
 const apiKey = process.env.ELEVENLABS_API_KEY;
 const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "Xb7hH8MSUJpSbSDYk0k2";
 const modelId = process.env.ELEVENLABS_MODEL_ID ?? "eleven_multilingual_v2";
-const videoId = process.argv[2] ?? process.env.VIDEO_ID ?? "simple-present-tense";
+const videoId =
+  process.argv[2] ?? process.env.VIDEO_ID ?? "simple-present-tense";
 
 if (!apiKey) {
   throw new Error("Missing ELEVENLABS_API_KEY environment variable.");
@@ -159,7 +175,9 @@ const writeGeneratedDurations = async (durations) => {
   );
   const rows = Object.entries(durations)
     .sort(([left], [right]) => left.localeCompare(right))
-    .map(([audioSrc, duration]) => `  ${JSON.stringify(audioSrc)}: ${duration},`)
+    .map(
+      ([audioSrc, duration]) => `  ${JSON.stringify(audioSrc)}: ${duration},`,
+    )
     .join("\n");
 
   await writeFile(
