@@ -17,7 +17,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 300,
+      durationInFrames: 330,
       eyebrow: "Learn English Smarter",
       title: "Past Simple Tense",
       subtitle: "Finished actions and events in the past.",
@@ -30,7 +30,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "uses",
       type: "tutorial-cards",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "When do we use it?",
       voiceover:
         "کِی از این زمان استفاده می‌کنیم؟ لطفاً به کارت‌ها نگاه کنید. کارت اول یه کار کاملاً تموم‌شده رو نشون میده: I watched a movie yesterday. کارت‌های بعدی هم نشون میدن که از این زمان برای اتفاقات گذشته، عادت‌های قدیمی مثل We played football و ترتیب اتفاقات تو داستان‌ها استفاده میشه.",
@@ -57,7 +57,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "structure",
       type: "formula-examples",
-      durationInFrames: 510,
+      durationInFrames: 540,
       title: "Sentence structure",
       formula: "Subject + past verb + object",
       note: "Use the past form of the main verb.",
@@ -74,7 +74,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "regular-verbs",
       type: "tutorial-cards",
-      durationInFrames: 510,
+      durationInFrames: 540,
       title: "Regular verbs",
       voiceover:
         "برای فعل‌های باقاعده، به کارت‌ها دقت کنید: تو کارت اول می‌بینید بیشتر فعل‌ها فقط ed می‌گیرن. اما کارت دوم میگه اگه فعلی آخرش e داشت، فقط d می‌گیره مثل lived. و طبق کارت سوم اگه آخر فعل y بود، y حذف میشه و ied می‌گیره مثل studied.",
@@ -101,7 +101,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "irregular-verbs",
       type: "formula-examples",
-      durationInFrames: 510,
+      durationInFrames: 540,
       title: "Irregular verbs",
       formula: "No -ed rule: learn the past form",
       note: "Irregular verbs change in different ways.",
@@ -113,7 +113,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "negative-sentences",
       type: "negative-formulas",
-      durationInFrames: 570,
+      durationInFrames: 600,
       title: "Negative sentences",
       voiceover:
         "برای منفی کردن، خیلی راحت did not یا مخفف اون یعنی didn't رو قبل از فعل میاریم. به مثال‌ها دقت کنید، نکته طلایی اینه که فعل برمی‌گرده به حالت ساده! تو مثال دوم نمی‌گیم didn't went، درستش اینه: didn't go.",
@@ -129,7 +129,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "questions",
       type: "question-formulas",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "Questions",
       voiceover:
         "سوالی کردنش هم کاری نداره. کلمه did میاد اول جمله. باز هم تو مثال‌ها می‌بینید که فعل ساده استفاده شده. مثلاً مثال اول: Did you study English? یعنی آیا انگلیسی خوندی؟",
@@ -148,7 +148,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "time-expressions",
       type: "tutorial-cards",
-      durationInFrames: 510,
+      durationInFrames: 540,
       title: "Past time expressions",
       voiceover:
         "کلمه‌های زمانی خیلی بهمون کمک می‌کنن. به کارت‌ها نگاه کنید: yesterday به معنی دیروز، last night یعنی دیشب، و last year یعنی سال گذشته. کارت آخر هم کلمه ago رو نشون میده؛ مثلاً She left two hours ago یعنی اون دو ساعت پیش رفت.",
@@ -175,7 +175,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 330,
+      durationInFrames: 360,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -198,7 +198,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 420,
+      durationInFrames: 450,
       title: "Past Simple Summary",
       voiceover:
         "عالی بود! پس یادتون باشه: گذشته ساده برای کارهای تموم‌شده‌ست، فعل‌های باقاعده ed می‌گیرن، و برای سوالی و منفی از did استفاده می‌کنیم. حتماً این نکات رو مرور کنید.",
@@ -214,7 +214,7 @@ export const pastSimpleLesson: ProjectVideo = {
     {
       id: "outro",
       type: "hero",
-      durationInFrames: 240,
+      durationInFrames: 270,
       eyebrow: "AI Language Learning",
       title: "LangAgent.ir",
       subtitle: "Learn English Like a Pro",

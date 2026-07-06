@@ -17,7 +17,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 300,
+      durationInFrames: 330,
       eyebrow: "Learn English Smarter",
       title: "Present Continuous Tense",
       subtitle: "Actions happening now and temporary situations.",
@@ -30,7 +30,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "uses",
       type: "tutorial-cards",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "When do we use it?",
       voiceover:
         "خب، کِی از این زمان استفاده می‌کنیم؟ علاوه بر کارهایی که همین الان در حال انجامن، برای موقعیت‌های موقتی، تغییراتی که دارن اتفاق می‌افتن و حتی برنامه‌های قطعی تو آینده نزدیک هم کاربرد داره. به مثال‌ها خوب دقت کنید.",
@@ -57,7 +57,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "structure",
       type: "formula-examples",
-      durationInFrames: 510,
+      durationInFrames: 540,
       title: "Sentence structure",
       formula: "Subject + am / is / are + Verb-ing",
       note: "Use am, is, or are before the -ing verb.",
@@ -74,7 +74,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "am-is-are-rule",
       type: "formula-examples",
-      durationInFrames: 480,
+      durationInFrames: 510,
       title: "Am / Is / Are rule",
       formula: "I am | He / She / It is | You / We / They are",
       note: "Choose the correct be verb for the subject.",
@@ -91,7 +91,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "negative-sentences",
       type: "negative-formulas",
-      durationInFrames: 570,
+      durationInFrames: 600,
       title: "Negative sentences",
       voiceover:
         "برای منفی کردن جملات کافیه فقط کلمه not رو بعد از افعال کمکی am، is یا are بیاریم. حواستون باشه که فعل اصلی همچنان همون ing خودش رو نگه می‌داره!",
@@ -110,7 +110,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "questions",
       type: "question-formulas",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "Questions",
       voiceover:
         "سوالی کردنش هم کاری نداره! فقط باید افعال کمکی am، is یا are رو بیاریم اول جمله، یعنی قبل از فاعل. به همین سادگی!",
@@ -129,7 +129,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "spelling-rules",
       type: "tutorial-cards",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "Verb + ing spelling",
       voiceover:
         "اضافه کردن ing معمولاً ساده‌ست، اما تو املا یه سری نکات هست. مثلاً گاهی اوقات e آخر فعل حذف میشه، یا حرف آخرش دو بار تکرار میشه. لطفاً این تغییرات رو تو مثال‌ها با دقت ببینید.",
@@ -156,7 +156,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 330,
+      durationInFrames: 360,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -179,7 +179,7 @@ export const presentContinuousLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 420,
+      durationInFrames: 450,
       title: "Present Continuous Summary",
       voiceover:
         "خسته نباشید، عالی بودید! حالا دیگه زمان حال استمراری رو کامل یاد گرفتید. مثلاً یادتون باشه ساختار اصلیمون am، is یا are به اضافه فعل ing دار هست. لطفاً به مثال‌ها دقت کنید و این نکات پایانی رو حتماً مرور کنید.",

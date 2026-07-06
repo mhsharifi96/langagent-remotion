@@ -17,7 +17,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 599,
+      durationInFrames: 629,
       eyebrow: "Learn English Smarter",
       title: "Past Continuous Tense",
       subtitle: "Actions that were happening at a specific time in the past.",
@@ -30,7 +30,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "uses",
       type: "tutorial-cards",
-      durationInFrames: 854,
+      durationInFrames: 884,
       title: "When do we use it?",
       voiceover:
         "کِی از این زمان استفاده می‌کنیم؟ به کارت‌ها دقت کنید. کارت اول یه لحظه مشخص رو میگه: ساعت ۸ داشتم درس می‌خوندم. کارت دوم برای کاریه که وسطش قطع شده: داشت آشپزی می‌کرد که زنگ زدم. کارت سوم دو تا کار همزمانه: اونا داشتن حرف می‌زدن در حالی که من کار می‌کردم. و کارت آخر برای فضاسازی تو داستان‌هاست.",
@@ -57,7 +57,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "structure",
       type: "formula-examples",
-      durationInFrames: 616,
+      durationInFrames: 646,
       title: "Sentence structure",
       formula: "Subject + was / were + Verb-ing",
       note: "Use was or were before the -ing verb.",
@@ -74,7 +74,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "was-were-rule",
       type: "formula-examples",
-      durationInFrames: 599,
+      durationInFrames: 629,
       title: "Was / Were rule",
       formula: "I / He / She / It was | You / We / They were",
       note: "Choose was or were based on the subject.",
@@ -91,7 +91,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "interrupted-actions",
       type: "tutorial-cards",
-      durationInFrames: 750,
+      durationInFrames: 780,
       title: "Interrupted actions",
       voiceover:
         "یکی از کاربردهای مهمش وقتیه که یه کار طولانی با یه اتفاق کوتاه قطع میشه. به کارت‌ها دقت کنید: کار طولانی تو گذشته استمراری میاد مثل I was sleeping (داشتم می‌خوابیدم)، و اتفاق کوتاه تو گذشته ساده‌ست مثل when the phone rang (که تلفن زنگ زد). جمله کاملشون رو تو کارت سوم ببینید.",
@@ -118,7 +118,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "while-and-when",
       type: "split-message",
-      durationInFrames: 676,
+      durationInFrames: 706,
       title: "While and when",
       leftTitle: "While",
       leftBody: "Use while with a longer action.\nWhile I was studying...",
@@ -131,7 +131,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "negative-sentences",
       type: "negative-formulas",
-      durationInFrames: 554,
+      durationInFrames: 584,
       title: "Negative sentences",
       voiceover:
         "منفی کردنش خیلی راحته. فقط یه not بعد از was یا were اضافه می‌کنیم که مخفف میشن wasn't و weren't. به مثال‌ها دقت کنید: I was not sleeping. نکته مهم اینه که فعل ing دارمون اصلاً تغییری نمی‌کنه.",
@@ -150,7 +150,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "questions",
       type: "question-formulas",
-      durationInFrames: 522,
+      durationInFrames: 552,
       title: "Questions",
       voiceover:
         "برای سوالی کردن، همون‌طور که تو فرمول می‌بینید، was یا were رو میاریم اول جمله. مثلاً تو مثال اول می‌پرسیم: Were you studying? یعنی آیا داشتی درس می‌خوندی؟ به بقیه مثال‌ها هم خوب دقت کنید.",
@@ -169,7 +169,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "time-expressions",
       type: "tutorial-cards",
-      durationInFrames: 592,
+      durationInFrames: 622,
       title: "Past Continuous clues",
       voiceover:
         "این کلمه‌ها نشانه‌های گذشته استمراری هستن. به کارت‌ها نگاه کنید: at 8 PM یعنی تو یه ساعت مشخص، یا all night یعنی تمام طول شب. کلمه‌های while و when هم که گفتیم رفیق‌های فابریک این زمان هستن!",
@@ -196,7 +196,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 602,
+      durationInFrames: 632,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -219,7 +219,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 484,
+      durationInFrames: 514,
       title: "Past Continuous Summary",
       voiceover:
         "خسته نباشید! پس یادتون نره: گذشته استمراری برای کاریه که تو گذشته در جریون بوده. ساختارش was/were به اضافه فعل ing داره. حتماً این نکات روی صفحه رو بخونید و مرور کنید.",
@@ -235,7 +235,7 @@ export const pastContinuousLesson: ProjectVideo = {
     {
       id: "outro",
       type: "hero",
-      durationInFrames: 323,
+      durationInFrames: 353,
       eyebrow: "AI Language Learning",
       title: "LangAgent.ir",
       subtitle: "Learn English Like a Pro",

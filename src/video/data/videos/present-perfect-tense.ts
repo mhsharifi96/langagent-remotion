@@ -17,7 +17,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 350,
+      durationInFrames: 410,
       eyebrow: "Learn English Smarter",
       title: "Present Perfect Tense",
       subtitle: "Past actions connected to the present.",
@@ -30,7 +30,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "main-idea",
       type: "split-message",
-      durationInFrames: 480,
+      durationInFrames: 540,
       title: "Main idea",
       leftTitle: "Past action",
       leftBody: "The action happened before now.",
@@ -43,7 +43,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "uses",
       type: "tutorial-cards",
-      durationInFrames: 650,
+      durationInFrames: 710,
       title: "When do we use it?",
       voiceover:
         "خب، کجاها از این زمان استفاده می‌کنیم؟ لطفاً به کارت‌ها دقت کنید. کارت اول در مورد تجربه‌های زندگیه: I have visited Turkey. کارت دوم نتیجه‌ایه که الان مهمه: کلیدهاش رو گم کرده. کارت سوم کاریه که از گذشته شروع شده و هنوزم ادامه داره، و کارت آخر هم برای اتفاقیه که همین تازگی رخ داده.",
@@ -70,7 +70,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "structure",
       type: "formula-examples",
-      durationInFrames: 600,
+      durationInFrames: 660,
       title: "Sentence structure",
       formula: "Subject + have / has + past participle",
       note: "Use the third form of the verb.",
@@ -87,7 +87,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "have-has-rule",
       type: "formula-examples",
-      durationInFrames: 570,
+      durationInFrames: 630,
       title: "Have / Has rule",
       formula: "I / You / We / They have | He / She / It has",
       note: "Choose have or has based on the subject.",
@@ -104,7 +104,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "past-participle",
       type: "tutorial-cards",
-      durationInFrames: 640,
+      durationInFrames: 700,
       title: "Past participle",
       voiceover:
         "حالا این قسمت سوم فعل یا past participle چیه؟ به کارت‌ها نگاه کنید. برای فعل‌های باقاعده، دقیقاً مثل گذشته ساده فقط یه ed می‌گیرن، مثل worked. اما فعل‌های بی‌قاعده شکلشون عوض میشه! مثلاً go میشه gone و eat میشه eaten. اینا رو حتماً باید به مرور زمان حفظ کنید.",
@@ -131,7 +131,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "already-yet-just",
       type: "tutorial-cards",
-      durationInFrames: 630,
+      durationInFrames: 690,
       title: "Already, yet, just",
       voiceover:
         "ما سه تا کلمه کلیدی تو این زمان داریم. به مثال‌های روی کارت‌ها دقت کنید: Already یعنی قبلاً یه کاری انجام شده. Yet معمولاً آخر جملات سوالی و منفی میاد و به معنیِ «هنوز» هست. و Just برای کاریه که همین الان یا خیلی تازه تموم شده.",
@@ -158,7 +158,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "for-and-since",
       type: "split-message",
-      durationInFrames: 500,
+      durationInFrames: 560,
       title: "For and since",
       leftTitle: "For",
       leftBody: "Use for with a length of time.\nfor two years",
@@ -171,7 +171,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "negative-sentences",
       type: "negative-formulas",
-      durationInFrames: 630,
+      durationInFrames: 690,
       title: "Negative sentences",
       voiceover:
         "منفی کردنش هم خیلی راحته! فقط کافیه کلمه not رو بعد از have یا has بیارید، که مخففشون میشه haven't و hasn't. به مثال‌ها دقت کنید؛ مثلاً می‌گیم I have not finished. حواستون باشه که فعل اصلی همچنان تو حالت قسمت سومش باقی می‌مونه.",
@@ -190,7 +190,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "questions",
       type: "question-formulas",
-      durationInFrames: 600,
+      durationInFrames: 660,
       title: "Questions",
       voiceover:
         "برای سوالی کردن هم، همون‌طور که تو فرمول می‌بینید، have یا has رو میاریم اول جمله، یعنی قبل از فاعل. مثلاً می‌پرسیم Have you finished? یعنی آیا کارت رو تموم کردی؟ به بقیه مثال‌ها هم خوب دقت کنید تا ساختار تو ذهنتون جا بیفته.",
@@ -209,7 +209,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "present-perfect-vs-past-simple",
       type: "split-message",
-      durationInFrames: 550,
+      durationInFrames: 610,
       title: "Present Perfect vs Past Simple",
       leftTitle: "Present Perfect",
       leftBody: "No exact finished time.\nI have seen that movie.",
@@ -222,7 +222,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 420,
+      durationInFrames: 480,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -245,7 +245,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 500,
+      durationInFrames: 560,
       title: "Present Perfect Summary",
       voiceover:
         "خسته نباشید، عالی بودید! پس یادتون نره: حال کامل یا Present Perfect پلی بین گذشته و حاله. ساختارش have/has به اضافه قسمت سوم فعله. لطفاً این نکات پایانی رو روی صفحه بخونید و خوب مرور کنید.",
@@ -261,7 +261,7 @@ export const presentPerfectLesson: ProjectVideo = {
     {
       id: "outro",
       type: "hero",
-      durationInFrames: 300,
+      durationInFrames: 360,
       eyebrow: "AI Language Learning",
       title: "LangAgent.ir",
       subtitle: "Learn English Like a Pro",

@@ -13,7 +13,7 @@ export const langAgentOverview: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 90,
+      durationInFrames: 120,
       eyebrow: "LangAgent",
       title: "Build agents around your product workflow",
       subtitle: "Turn features, use cases, and launches into generated videos.",
@@ -21,7 +21,7 @@ export const langAgentOverview: ProjectVideo = {
     {
       id: "features",
       type: "feature-list",
-      durationInFrames: 150,
+      durationInFrames: 180,
       title: "Each video can tell a different story",
       features: [
         {
@@ -43,7 +43,7 @@ export const langAgentOverview: ProjectVideo = {
     {
       id: "architecture",
       type: "split-message",
-      durationInFrames: 120,
+      durationInFrames: 150,
       title: "Use structure, not copied compositions",
       leftTitle: "Project data",
       leftBody: "Defines products, features, copy, colors, and render formats.",
@@ -53,7 +53,7 @@ export const langAgentOverview: ProjectVideo = {
     {
       id: "outro",
       type: "outro",
-      durationInFrames: 75,
+      durationInFrames: 105,
       title: "Add the next video by adding data",
       cta: "Render: langagent-overview",
     },

@@ -17,7 +17,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 270,
+      durationInFrames: 300,
       eyebrow: "Learn English Smarter",
       title: "Simple Present Tense",
       subtitle: "Habits, routines, facts, and general truths.",
@@ -30,7 +30,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "uses",
       type: "tutorial-cards",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "When do we use it?",
       voiceover:
         "خب، کِی از زمان حال ساده استفاده می‌کنیم؟ وقتی می‌خوایم درباره عادت‌ها، کارهای روتین و روزمره و حقایق علمی یا همیشگی صحبت کنیم.",
@@ -57,7 +57,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "base-structure",
       type: "formula-examples",
-      durationInFrames: 480,
+      durationInFrames: 510,
       title: "Sentence structure",
       formula: "Subject + Verb + Object",
       note: "For I, you, we, and they, use the base verb.",
@@ -74,7 +74,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "third-person-rule",
       type: "formula-examples",
-      durationInFrames: 450,
+      durationInFrames: 480,
       title: "He / She / It rule",
       formula: "He / She / It + Verb + s/es",
       note: "Add s or es to the verb.",
@@ -90,7 +90,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "negative-sentences",
       type: "negative-formulas",
-      durationInFrames: 600,
+      durationInFrames: 630,
       title: "Negative sentences",
       voiceover:
         "برای منفی کردن جملات، از do not و does not استفاده می‌کنیم. یادتون باشه، وقتی does not میاد، اون s یا es از آخر فعل اصلی حذف میشه و فعل به حالت ساده برمی‌گرده.",
@@ -109,7 +109,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "questions",
       type: "question-formulas",
-      durationInFrames: 540,
+      durationInFrames: 570,
       title: "Questions",
       voiceover:
         "سوالی کردن هم خیلی راحته. فقط کافیه do یا does رو بیاریم اول جمله، و قبل از فاعل قرار بدیم.",
@@ -128,7 +128,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 300,
+      durationInFrames: 330,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -151,7 +151,7 @@ export const simplePresentTenseLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 420,
+      durationInFrames: 450,
       title: "Simple Present Summary",
       voiceover:
         "عالی بود خسته نباشید! حالا دیگه شما زمان حال ساده و کاربردهاش رو به خوبی یاد گرفتید. این نکات رو حتماً مرور کنید.",

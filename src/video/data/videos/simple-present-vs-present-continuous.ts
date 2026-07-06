@@ -17,7 +17,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "intro",
       type: "hero",
-      durationInFrames: 300,
+      durationInFrames: 330,
       eyebrow: "Learn English Smarter",
       title: "Simple Present vs Present Continuous",
       subtitle: "Compare habits and routines with actions happening now.",
@@ -30,7 +30,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "main-idea",
       type: "split-message",
-      durationInFrames: 360,
+      durationInFrames: 390,
       title: "Main idea",
       leftTitle: "Simple Present",
       leftBody: "Habits, routines, facts, and general truths.",
@@ -44,7 +44,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "structure-comparison",
       type: "split-message",
-      durationInFrames: 390,
+      durationInFrames: 420,
       title: "Sentence structure",
       leftTitle: "Simple Present",
       leftBody: "Subject + base verb\nHe / She / It + verb + s/es",
@@ -57,7 +57,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "example-cards",
       type: "tutorial-cards",
-      durationInFrames: 750,
+      durationInFrames: 780,
       title: "Example pairings",
       voiceover:
         "بیاید با چند تا مثال، این تفاوت رو خیلی روشن‌تر ببینیم. مثلاً به جفت اول دقت کنید: وقتی می‌گیم I drink coffee every morning، یعنی من هر روز صبح قهوه می‌خورم، که یه عادته و حال ساده‌ست. اما وقتی می‌گیم I am drinking coffee now، یعنی دقیقاً همین الان دارم قهوه می‌خورم. یا تو مثال دوم: She works at a bank یعنی شغل همیشگی اونه، ولی She is working from home this week یه وضعیت موقتی برای این هفته‌ست که از حال استمراری استفاده کردیم. لطفاً به بقیه مثال‌ها هم خوب دقت کنید.",
@@ -85,7 +85,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "negative-and-question-compare",
       type: "split-message",
-      durationInFrames: 390,
+      durationInFrames: 420,
       title: "Negative and question forms",
       leftTitle: "Simple Present",
       leftBody:
@@ -101,7 +101,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "quick-practice",
       type: "practice",
-      durationInFrames: 330,
+      durationInFrames: 360,
       title: "Quick practice",
       question: "Choose the correct sentence:",
       revealAtFrame: 60,
@@ -124,7 +124,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "summary",
       type: "summary",
-      durationInFrames: 420,
+      durationInFrames: 450,
       title: "Comparison summary",
       voiceover:
         "خسته نباشید، عالی بودید! حالا دیگه فرق بین زمان حال ساده و حال استمراری رو کامل می‌دونید. فقط یادتون باشه: حال ساده برای عادت‌ها و حقایق، و حال استمراری برای کاریه که همین الان یا به طور موقت در حال انجامه. لطفاً به این نکات پایانی خوب دقت کنید.",
@@ -140,7 +140,7 @@ export const simplePresentVsContinuousLesson: ProjectVideo = {
     {
       id: "outro",
       type: "outro",
-      durationInFrames: 240,
+      durationInFrames: 270,
       title: "LangAgent.ir",
       cta: "Learn English Like a Pro",
       voiceover:
