@@ -14,6 +14,7 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
   brand,
 }) => {
   const frame = useCurrentFrame();
+  const isDense = scene.points.length > 5;
 
   return (
     <SceneFrame theme={theme} brand={brand}>
@@ -30,7 +31,7 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
           style={{
             margin: 0,
             color: theme.text,
-            fontSize: 64,
+            fontSize: isDense ? 58 : 64,
             fontWeight: 900,
             letterSpacing: 0,
             lineHeight: 1,
@@ -39,7 +40,13 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
         >
           {scene.title}
         </h1>
-        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: isDense ? 10 : 16,
+          }}
+        >
           {scene.points.map((point, index) => {
             const start = index * 14;
             return (
@@ -47,12 +54,12 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
                 key={point}
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "52px 1fr",
-                  gap: 18,
+                  gridTemplateColumns: isDense ? "46px 1fr" : "52px 1fr",
+                  gap: isDense ? 14 : 18,
                   alignItems: "center",
                   borderRadius: 8,
                   backgroundColor: theme.surface,
-                  padding: "17px 22px",
+                  padding: isDense ? "12px 18px" : "17px 22px",
                   boxShadow: "0 12px 26px rgba(15, 23, 42, 0.1)",
                   opacity: interpolate(frame, [start, start + 18], [0, 1], {
                     extrapolateLeft: "clamp",
@@ -72,16 +79,16 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
               >
                 <div
                   style={{
-                    width: 44,
-                    height: 44,
-                    borderRadius: 44,
+                    width: isDense ? 38 : 44,
+                    height: isDense ? 38 : 44,
+                    borderRadius: isDense ? 38 : 44,
                     backgroundColor:
                       index % 2 === 0 ? theme.primary : theme.accent,
                     color: "#ffffff",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    fontSize: 26,
+                    fontSize: isDense ? 23 : 26,
                     fontWeight: 900,
                   }}
                 >
@@ -90,8 +97,8 @@ export const SummaryScene: React.FC<SummarySceneProps> = ({
                 <div
                   style={{
                     color: theme.text,
-                    fontSize: 28,
-                    lineHeight: 1.12,
+                    fontSize: isDense ? 24 : 28,
+                    lineHeight: isDense ? 1.06 : 1.12,
                     fontWeight: 850,
                     letterSpacing: 0,
                   }}

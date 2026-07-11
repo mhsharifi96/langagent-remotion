@@ -1,8 +1,12 @@
 import type { Project, ProjectVideo } from "../types";
+import { allTensesFastReviewLesson } from "./videos/all-tenses-fast-review";
 import { langAgentOverview } from "./videos/langagent-overview";
+import { modalVerbsGoingToUsedToLesson } from "./videos/modal-verbs-going-to-used-to";
 import { pastContinuousLesson } from "./videos/past-continuous-tense";
+import { pastPerfectComparisonLesson } from "./videos/past-perfect-vs-past-perfect-continuous-vs-past-simple";
 import { pastSimpleLesson } from "./videos/past-simple-tense";
 import { presentContinuousLesson } from "./videos/present-continuous-tense";
+import { presentPerfectContinuousLesson } from "./videos/present-perfect-continuous-tense";
 import { presentPerfectLesson } from "./videos/present-perfect-tense";
 import { simplePresentTenseLesson } from "./videos/simple-present-tense";
 import { simplePresentVsContinuousLesson } from "./videos/simple-present-vs-present-continuous";
@@ -22,7 +26,11 @@ export const projects: readonly Project[] = [
       simplePresentVsContinuousLesson,
       pastSimpleLesson,
       pastContinuousLesson,
+      pastPerfectComparisonLesson,
       presentPerfectLesson,
+      presentPerfectContinuousLesson,
+      modalVerbsGoingToUsedToLesson,
+      allTensesFastReviewLesson,
     ],
   },
 ];

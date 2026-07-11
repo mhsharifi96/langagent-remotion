@@ -1,4 +1,5 @@
 import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
+import { generatedAudioDurations } from "./video/data/generatedAudioDurations";
 import { videos } from "./video/data/projects";
 import { getTimeline, findVideo } from "./video/lib/timeline";
 import { SceneRenderer } from "./video/scenes/SceneRenderer";
@@ -22,7 +23,7 @@ export const VideoComposition: React.FC<VideoCompositionProps> = ({
         </Sequence>
       ))}
       {timeline.map((scene) =>
-        scene.audioSrc ? (
+        scene.audioSrc && generatedAudioDurations[scene.audioSrc] ? (
           <Sequence
             key={`${scene.id}-audio`}
             from={scene.from + (scene.audioOffsetInFrames ?? 0)}
