@@ -1,7 +1,9 @@
 import type { Project, ProjectVideo } from "../types";
 import { allTensesFastReviewLesson } from "./videos/all-tenses-fast-review";
+import { conditionalsGrammarLesson } from "./videos/conditionals-grammar";
 import { langAgentOverview } from "./videos/langagent-overview";
 import { modalVerbsGoingToUsedToLesson } from "./videos/modal-verbs-going-to-used-to";
+import { passiveVoiceAllTensesLesson } from "./videos/passive-voice-all-tenses";
 import { pastContinuousLesson } from "./videos/past-continuous-tense";
 import { pastPerfectComparisonLesson } from "./videos/past-perfect-vs-past-perfect-continuous-vs-past-simple";
 import { pastSimpleLesson } from "./videos/past-simple-tense";
@@ -31,6 +33,8 @@ export const projects: readonly Project[] = [
       presentPerfectContinuousLesson,
       modalVerbsGoingToUsedToLesson,
       allTensesFastReviewLesson,
+      conditionalsGrammarLesson,
+      passiveVoiceAllTensesLesson,
     ],
   },
 ];

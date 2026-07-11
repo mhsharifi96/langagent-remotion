@@ -120,6 +120,7 @@ const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "Xb7hH8MSUJpSbSDYk0k2";
 const modelId = process.env.ELEVENLABS_MODEL_ID ?? "eleven_multilingual_v2";
 const videoId =
   process.argv[2] ?? process.env.VIDEO_ID ?? "simple-present-tense";
+const sceneId = process.argv[3] ?? process.env.SCENE_ID;
 
 if (!apiKey) {
   throw new Error("Missing ELEVENLABS_API_KEY environment variable.");
@@ -135,14 +136,21 @@ if (!video) {
 }
 
 const voiceovers = video.scenes
-  .filter((scene) => scene.voiceover && scene.audioSrc)
+  .filter(
+    (scene) =>
+      (!sceneId || scene.id === sceneId) && scene.voiceover && scene.audioSrc,
+  )
   .map((scene) => ({
     audioSrc: scene.audioSrc,
     text: scene.voiceover,
   }));
 
 if (voiceovers.length === 0) {
-  throw new Error("No scenes with both voiceover and audioSrc were found.");
+  throw new Error(
+    sceneId
+      ? `No scene with id "${sceneId}" and both voiceover and audioSrc was found.`
+      : "No scenes with both voiceover and audioSrc were found.",
+  );
 }
 
 const getAudioDuration = async (audioSrc) => {
@@ -187,7 +195,11 @@ const writeGeneratedDurations = async (durations) => {
 };
 
 const durations = {};
-console.log(`Generating ${voiceovers.length} voiceovers for ${video.id}`);
+console.log(
+  `Generating ${voiceovers.length} voiceovers for ${video.id}${
+    sceneId ? ` scene ${sceneId}` : ""
+  }`,
+);
 
 for (const item of voiceovers) {
   const response = await fetch(
