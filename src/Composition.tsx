@@ -13,6 +13,13 @@ export const VideoComposition: React.FC<VideoCompositionProps> = ({
 
   return (
     <AbsoluteFill>
+      {video.backgroundMusicSrc ? (
+        <Audio
+          loop
+          src={staticFile(video.backgroundMusicSrc)}
+          volume={() => video.backgroundMusicVolume ?? 0.12}
+        />
+      ) : null}
       {timeline.map((scene) => (
         <Sequence
           key={scene.id}

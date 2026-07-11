@@ -6,6 +6,7 @@ import {
   interpolate,
   staticFile,
   useCurrentFrame,
+  useVideoConfig,
 } from "remotion";
 import type { ProjectVideo, Theme } from "../types";
 
@@ -21,6 +22,15 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
   children,
 }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const isPortrait = height > width;
+  const isSquare = width === height;
+  const isDark = theme.background !== "#f7fbff";
+  const padding = isPortrait
+    ? "110px 58px"
+    : isSquare
+      ? "82px 70px"
+      : "84px 92px";
 
   return (
     <AbsoluteFill
@@ -36,13 +46,24 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
         <div
           style={{
             position: "absolute",
-            width: 420,
-            height: 420,
-            borderRadius: 420,
+            inset: 0,
+            opacity: isDark ? 0.28 : 0.16,
+            backgroundImage:
+              "linear-gradient(rgba(148, 163, 184, 0.26) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.26) 1px, transparent 1px)",
+            backgroundSize: isPortrait ? "72px 72px" : "56px 56px",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            width: isPortrait ? 760 : 560,
+            height: isPortrait ? 220 : 150,
+            borderRadius: 8,
             backgroundColor: theme.primary,
-            opacity: 0.2,
-            top: -160,
-            right: -80,
+            opacity: isDark ? 0.18 : 0.16,
+            top: isPortrait ? 80 : 36,
+            right: isPortrait ? -260 : -150,
+            rotate: "14deg",
             scale: interpolate(frame, [0, 75], [0.9, 1.08], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
@@ -53,14 +74,23 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
         <div
           style={{
             position: "absolute",
-            width: 560,
-            height: 220,
-            borderRadius: 999,
+            width: isPortrait ? 620 : 500,
+            height: isPortrait ? 180 : 130,
+            borderRadius: 8,
             backgroundColor: theme.secondary,
-            opacity: 0.14,
-            bottom: -80,
-            left: -120,
-            rotate: "-9deg",
+            opacity: isDark ? 0.14 : 0.12,
+            bottom: isPortrait ? 90 : 42,
+            left: isPortrait ? -230 : -160,
+            rotate: "-13deg",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background:
+              "linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.18) 100%)",
+            opacity: isDark ? 1 : 0,
           }}
         />
       </AbsoluteFill>
@@ -69,7 +99,7 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
           position: "relative",
           width: "100%",
           height: "100%",
-          padding: "84px 92px",
+          padding,
           boxSizing: "border-box",
         }}
       >
@@ -77,23 +107,30 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
           <div
             style={{
               position: "absolute",
-              top: 28,
-              right: 40,
+              top: isPortrait ? 30 : 28,
+              right: isPortrait ? 32 : 40,
               display: "flex",
               alignItems: "center",
-              gap: 12,
+              gap: isPortrait ? 10 : 12,
               borderRadius: 8,
-              backgroundColor: "rgba(255, 255, 255, 0.78)",
-              padding: "10px 14px",
-              boxShadow: "0 12px 28px rgba(15, 23, 42, 0.12)",
+              backgroundColor: isDark
+                ? "rgba(15, 23, 42, 0.72)"
+                : "rgba(255, 255, 255, 0.78)",
+              border: isDark
+                ? "1px solid rgba(148, 163, 184, 0.24)"
+                : "1px solid rgba(255, 255, 255, 0.55)",
+              padding: isPortrait ? "8px 11px" : "10px 14px",
+              boxShadow: isDark
+                ? "0 18px 42px rgba(0, 0, 0, 0.28)"
+                : "0 12px 28px rgba(15, 23, 42, 0.12)",
               zIndex: 4,
             }}
           >
             <Img
               src={staticFile(brand.logoSrc)}
               style={{
-                width: 42,
-                height: 42,
+                width: isPortrait ? 36 : 42,
+                height: isPortrait ? 36 : 42,
                 borderRadius: 8,
                 objectFit: "cover",
               }}
@@ -102,7 +139,7 @@ export const SceneFrame: React.FC<SceneFrameProps> = ({
             <div
               style={{
                 color: theme.text,
-                fontSize: 25,
+                fontSize: isPortrait ? 21 : 25,
                 lineHeight: 1,
                 fontWeight: 900,
                 letterSpacing: 0,

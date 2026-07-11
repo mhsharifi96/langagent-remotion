@@ -104,6 +104,100 @@ export type SummaryScene = BaseScene & {
   readonly points: readonly string[];
 };
 
+export type PassageWordTiming = {
+  readonly text: string;
+  readonly startFrame: number;
+  readonly endFrame: number;
+};
+
+export type PassageSentenceTiming = {
+  readonly text: string;
+  readonly words: readonly PassageWordTiming[];
+};
+
+export type PassageVocabularyItem = {
+  readonly word: string;
+  readonly ipa: string;
+  readonly partOfSpeech: string;
+  readonly meaning: string;
+  readonly definition: string;
+  readonly example: string;
+  readonly pronunciationTip?: string;
+};
+
+export type PassagePhraseItem = {
+  readonly phrase: string;
+  readonly meaning: string;
+  readonly usage: string;
+  readonly example: string;
+};
+
+export type PassageGrammarNote = {
+  readonly rule: string;
+  readonly why: string;
+  readonly structure: string;
+  readonly example: string;
+};
+
+export type PassagePronunciationTip = {
+  readonly word: string;
+  readonly ipa: string;
+  readonly stress: string;
+  readonly mouth: string;
+  readonly commonMistake: string;
+};
+
+export type PassageTitleScene = BaseScene & {
+  readonly type: "passage-title";
+  readonly title: string;
+  readonly topic: string;
+  readonly difficulty: string;
+  readonly accent: string;
+  readonly logoSrc: string;
+  readonly logoLabel: string;
+};
+
+export type PassageReadingScene = BaseScene & {
+  readonly type: "passage-reading";
+  readonly title: string;
+  readonly mode: "sentence" | "final";
+  readonly sentenceIndex?: number;
+  readonly sentences: readonly PassageSentenceTiming[];
+  readonly subtitle?: string;
+  readonly wpm: number;
+};
+
+export type SentenceExplanationScene = BaseScene & {
+  readonly type: "sentence-explanation";
+  readonly title: string;
+  readonly sentence: string;
+  readonly sentenceIndex: number;
+  readonly sentenceCount: number;
+  readonly vocabulary: readonly PassageVocabularyItem[];
+  readonly phrases: readonly PassagePhraseItem[];
+  readonly grammarNotes: readonly PassageGrammarNote[];
+};
+
+export type PronunciationTipsScene = BaseScene & {
+  readonly type: "pronunciation-tips";
+  readonly title: string;
+  readonly tips: readonly PassagePronunciationTip[];
+};
+
+export type QuickReviewScene = BaseScene & {
+  readonly type: "quick-review";
+  readonly title: string;
+  readonly vocabulary: readonly string[];
+  readonly phrases: readonly string[];
+  readonly grammarPoints: readonly string[];
+};
+
+export type PassageEndingScene = BaseScene & {
+  readonly type: "passage-ending";
+  readonly title: string;
+  readonly lines: readonly string[];
+};
+
 export type VideoScene =
   | HeroScene
   | FeatureListScene
@@ -114,7 +208,13 @@ export type VideoScene =
   | NegativeFormulaScene
   | QuestionFormulaScene
   | PracticeScene
-  | SummaryScene;
+  | SummaryScene
+  | PassageTitleScene
+  | PassageReadingScene
+  | SentenceExplanationScene
+  | PronunciationTipsScene
+  | QuickReviewScene
+  | PassageEndingScene;
 
 export type ProjectVideo = {
   readonly id: string;
@@ -127,6 +227,8 @@ export type ProjectVideo = {
     readonly logoSrc: string;
     readonly label: string;
   };
+  readonly backgroundMusicSrc?: string;
+  readonly backgroundMusicVolume?: number;
   readonly scenes: readonly VideoScene[];
 };
 

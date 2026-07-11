@@ -53,6 +53,57 @@ Generate voiceover audio:
 npm run voice:video -- simple-present-vs-present-continuous
 ```
 
+## English Passage Lesson Videos
+
+The reusable passage generator lives in
+`src/video/lib/englishPassageLesson.ts`. Add a new data file under
+`src/video/data/videos/` and pass the requested input shape:
+
+```ts
+import { createEnglishPassageLesson } from "../../lib/englishPassageLesson";
+
+export const myPassageLesson = createEnglishPassageLesson({
+  id: "my-passage-lesson",
+  title: "Lesson Title",
+  topic: "Listening and vocabulary",
+  text: "...English passage...",
+  voice: "en-US",
+  difficulty: "B1",
+  theme: "light",
+  aspectRatio: "16:9",
+});
+```
+
+Register the exported video in `src/video/data/projects.ts`.
+
+The generator automatically:
+
+- splits the passage into sentences
+- creates one reading scene per sentence
+- estimates word-level karaoke timings
+- creates one explanation section per sentence
+- adds vocabulary, phrase, grammar, pronunciation, review, final reading, and
+  ending scenes
+- supports `16:9`, `9:16`, and `1:1` output formats
+
+Preview the included demo:
+
+```bash
+npm run dev
+```
+
+Render the included demo:
+
+```bash
+npx remotion render english-passage-demo
+```
+
+Generate narration for all scenes with the existing ElevenLabs workflow:
+
+```bash
+npm run voice:video -- english-passage-demo
+```
+
 ## Notes
 
 - Video compositions are registered automatically from `src/video/data/projects.ts`.

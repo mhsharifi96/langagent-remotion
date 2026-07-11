@@ -1,6 +1,7 @@
 import type { Project, ProjectVideo } from "../types";
 import { allTensesFastReviewLesson } from "./videos/all-tenses-fast-review";
 import { conditionalsGrammarLesson } from "./videos/conditionals-grammar";
+import { englishPassageDemoLesson } from "./videos/english-passage-demo";
 import { langAgentOverview } from "./videos/langagent-overview";
 import { modalVerbsGoingToUsedToLesson } from "./videos/modal-verbs-going-to-used-to";
 import { passiveVoiceAllTensesLesson } from "./videos/passive-voice-all-tenses";
@@ -36,6 +37,11 @@ export const projects: readonly Project[] = [
       conditionalsGrammarLesson,
       passiveVoiceAllTensesLesson,
     ],
+  },
+  {
+    id: "english-passage-lessons",
+    name: "English Passage Lessons",
+    videos: [englishPassageDemoLesson],
   },
 ];
 
